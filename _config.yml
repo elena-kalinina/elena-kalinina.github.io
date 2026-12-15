@@ -1,0 +1,22 @@
+title: Elena Kalinina
+email: elena.kalinina@sinch.com
+description: Technical notes, experiments, and research in machine learning, neural network interpretability, and systems.
+baseurl: "" # root user site
+url: "https://elena-kalinina.github.io"
+author: Elena Kalinina
+github_username: elena-kalinina
+
+# Native GitHub Pages theme (zero build configuration needed)
+theme: minima
+
+header_pages:
+  - about.md
+
+minima:
+  date_format: "%B %-d, %Y"
+  social_links:
+    - { platform: github, user_url: "https://github.com/elena-kalinina" }
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
